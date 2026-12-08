@@ -1,0 +1,93 @@
+/* ملف CSS لتصميم موقع المدرسة */
+body {
+    direction: ltr;
+    text-align: right;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f9f9f9;
+    /* لتنسيق النص لليمين */
+.text-right {
+    text-align: right;
+    direction: rtl; /* هذا يضمن أن اللغة العربية تظهر بشكل صحيح */
+}
+
+
+}
+
+ /* اللوقو */
+ .navbar img {
+    width: 100px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 30px;
+    direction:ltr;
+  }
+
+header {
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+   
+    background-color: #e2e1cf;
+    color: #333;
+    text-align: center;
+    
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+/*header nav ul li {
+    display: inline;
+    margin: 0 10px;
+}*/
+
+header nav ul li a {
+   color: #333;
+    
+    
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    margin: 20px 0;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+    display: block;
+    margin-top: 10px;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+/* تنسيق التذييل */
+footer {
+    background-color: #333; /* لون خلفية */
+    color: #fff; /* لون النص */
+    padding: 30px; /* مسافات داخلية */
+    text-align: center;
+}
+/* حقوق النشر */
+footer .copyright {
+    font-size: 15px;
+    color: #aaa;
+    margin-top: 15px;
+}

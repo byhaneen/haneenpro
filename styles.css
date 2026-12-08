@@ -1,0 +1,151 @@
+/* ملف CSS لتصميم موقع المدرسة */
+body {
+    direction: ltr;
+    text-align: right;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f9f9f9;
+    /* لتنسيق النص لليمين */
+.text-right {
+    text-align: right;
+    direction: rtl; /* هذا يضمن أن اللغة العربية تظهر بشكل صحيح */
+}
+
+
+}
+
+ /* اللوقو */
+ .navbar img {
+    width: 100px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 30px;
+    direction:ltr;
+  }
+
+header {
+    background-color: #e2e1cf;
+    color: #333;
+    text-align: center;
+    padding: 20px 0;
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+header nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+header nav ul li a {
+   color: #333;
+    
+    
+}
+
+a {
+    color: inherit; /* اجعل لون الرابط مثل النص المحيط به */
+    text-decoration: none; /* إزالة الخط السفلي */
+}
+main {
+    padding: 20px;
+}
+
+section {
+    margin: 20px 0;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+    display: block;
+    margin-top: 10px;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+ /* تنسيق التذييل */
+footer {
+    background-color: #333; /* لون خلفية */
+    color: #fff; /* لون النص */
+    padding: 20px; /* مسافات داخلية */
+    text-align: center;
+}
+
+/* تنسيق قسم مواقع التواصل */
+footer .social-links {
+    display: flex; /* توزيع العناصر أفقياً */
+     justify-content: space-between;  /*مسافة بين العناصر */
+    align-items: center; /* محاذاة العناصر عموديًا */
+    flex-wrap:wrap; /* السماح بتغيير السطر إذا كانت الشاشة صغيرة */
+    margin-bottom: 15px;}
+
+
+/* تنسيق قسم معلومات الاتصال */
+footer .social-links .contact-info {
+    text-align: right; /* جعل النصوص على اليمين */
+}
+
+footer .social-links .contact-info a {
+    display: block; /* عرض كل عنصر في سطر جديد */
+    margin-bottom: 5px; /* مسافة بين الهاتف والبريد */
+    text-decoration: none; /* إزالة الخط السفلي */
+    color: #fff; /* لون النص */
+    font-size: 16px; /* حجم النص */
+    /*vertical-align: middle; /* محاذاة الأيقونة مع النص */
+}
+
+/*footer.social-links.contact-info img {
+   /* width: 20px; /* حجم الأيقونة */
+   /* height: 20px; /* نفس العرض والطول */
+   /* margin-left: 8px; /* مسافة بين الأيقونة والنص */
+/*}
+
+/* تنسيق أيقونات مواقع التواصل 
+footer .social-links .social-icons {
+    text-align: left; /* جعل الأيقونات تبدأ من اليسار */
+
+
+footer .social-links .social-icons a {
+    margin: 0 10px; /* مسافة بين الأيقونات */
+}
+
+/*footer .social-links .social-icons img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%; /* جعل الأيقونات دائرية 
+    transition: transform 0.3s;
+
+footer .social-links .social-icons img:hover {
+    transform: scale(1.2); /* تكبير الأيقونة عند التمرير */
+
+
+/* حقوق النشر */
+footer .copyright {
+    font-size: 14px;
+    color: #aaa;
+    margin-top: 10px;
+}
